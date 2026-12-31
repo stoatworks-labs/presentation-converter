@@ -37,14 +37,14 @@ which converts a demo folder and photographs the result.*
 
 ## Download
 
-**[v0.3.1](https://github.com/stoatworks-labs/presentation-converter/releases/tag/v0.3.1)**
+**[v0.3.2](https://github.com/stoatworks-labs/presentation-converter/releases/tag/v0.3.2)**
 
 This release contains:
 
-- [`presentation-converter-cli-0.3.1.tgz`](https://github.com/stoatworks-labs/presentation-converter/releases/download/v0.3.1/presentation-converter-cli-0.3.1.tgz) — npm package, 9 KB
-- [`presentation-converter-core-0.3.1.tgz`](https://github.com/stoatworks-labs/presentation-converter/releases/download/v0.3.1/presentation-converter-core-0.3.1.tgz) — npm package, 74 KB
-- [`presentation-converter-server-0.3.1.tgz`](https://github.com/stoatworks-labs/presentation-converter/releases/download/v0.3.1/presentation-converter-server-0.3.1.tgz) — npm package, 30 KB
-- [`presentationconverter-0.3.1.tar.gz`](https://github.com/stoatworks-labs/presentation-converter/releases/download/v0.3.1/presentationconverter-0.3.1.tar.gz) — Nextcloud app package, 16 KB
+- [`presentation-converter-cli-0.3.2.tgz`](https://github.com/stoatworks-labs/presentation-converter/releases/download/v0.3.2/presentation-converter-cli-0.3.2.tgz) — npm package, 9 KB
+- [`presentation-converter-core-0.3.2.tgz`](https://github.com/stoatworks-labs/presentation-converter/releases/download/v0.3.2/presentation-converter-core-0.3.2.tgz) — npm package, 74 KB
+- [`presentation-converter-server-0.3.2.tgz`](https://github.com/stoatworks-labs/presentation-converter/releases/download/v0.3.2/presentation-converter-server-0.3.2.tgz) — npm package, 30 KB
+- [`presentationconverter-0.3.2.tar.gz`](https://github.com/stoatworks-labs/presentation-converter/releases/download/v0.3.2/presentationconverter-0.3.2.tar.gz) — Nextcloud app package, 16 KB
 
 All builds, checksums and release notes: [github.com/stoatworks-labs/presentation-converter/releases](https://github.com/stoatworks-labs/presentation-converter/releases).
 
