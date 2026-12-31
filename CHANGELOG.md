@@ -5,6 +5,14 @@ All notable changes to this project are recorded here. Versions follow
 
 ## [Unreleased]
 
+## [0.3.2] — 2026-12-31
+
+A dependency release. No conversion behaviour changed.
+
+### Changed
+
+- fast-xml-parser 5.12.2, fflate 0.8.4 and chokidar 6.0.1, and the toolchain packages.
+
 ## [0.3.0] — 2026-10-24
 
 ### Added
